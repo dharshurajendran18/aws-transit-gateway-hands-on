@@ -3,7 +3,10 @@ This project demonstrates the manual creation and configuration of AWS Transit G
 ## Objective
 
 To understand how multiple VPCs communicate
-with each other using AWS Transit Gateway.
+
+Transit gateway used to connect multiple vpc and on premises networks through a central network hub.
+Enables transitive routing between all connected networks
+Transit gateaway has own route tabale decide where to send the traffic
 
 ## AWS Services Used
 
